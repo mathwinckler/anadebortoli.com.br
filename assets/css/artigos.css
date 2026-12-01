@@ -1,0 +1,60 @@
+/* Seção de artigos: lista (/artigos/) e página de artigo. Importa depois do base.css.
+   Topo e rodapé repetem os da home para a navegação ser a mesma. */
+
+.topo { position: sticky; top: 0; z-index: 20; background: rgba(228, 225, 218, .92); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(153, 140, 120, .25); }
+.topo-dentro { max-width: 1080px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--marrom); }
+.marca img { width: 30px; height: auto; }
+.marca span { font-family: var(--serifa); font-size: 21px; letter-spacing: -.02em; }
+.menu { display: flex; gap: 22px; font-size: 13px; align-items: center; }
+.menu a { color: var(--marrom); text-decoration: none; }
+.menu a:hover { color: var(--oliva); text-decoration: underline; text-underline-offset: 4px; }
+.menu .agendar-topo { background: var(--marrom); color: var(--creme); padding: 8px 14px; border-radius: 10px; }
+.menu .agendar-topo:hover { background: var(--oliva); color: var(--creme); text-decoration: none; }
+@media (max-width: 760px) { .menu a:not(.agendar-topo) { display: none; } }
+
+.artigo { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; padding: 44px 22px 64px; }
+.rotulo-secao { font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: var(--taupe); margin-bottom: 14px; }
+.trilha { font-size: 12px; letter-spacing: .08em; color: var(--taupe); margin-bottom: 22px; }
+.trilha a { color: var(--taupe); }
+.artigo h1 { font-family: var(--serifa); font-weight: 400; font-size: clamp(38px, 6vw, 56px); line-height: 1.02; letter-spacing: -.035em; color: var(--marrom); }
+.artigo h1 em { font-style: italic; }
+.linha-fina { margin-top: 20px; font-size: 19px; line-height: 1.5; color: var(--oliva); }
+.assinatura { margin-top: 18px; padding-bottom: 26px; border-bottom: 1px solid rgba(153, 140, 120, .3); font-size: 13px; color: #7a6c5c; }
+.assinatura a { color: inherit; }
+
+.corpo { margin-top: 30px; }
+.corpo p, .corpo li { font-size: 17px; line-height: 1.7; letter-spacing: -.005em; }
+.corpo p + p, .corpo ul + p { margin-top: 16px; }
+.corpo h2 { margin-top: 46px; margin-bottom: 14px; font-family: var(--serifa); font-weight: 400; font-size: clamp(28px, 4.4vw, 36px); line-height: 1.08; letter-spacing: -.03em; color: var(--marrom); }
+.corpo h3 { margin-top: 26px; margin-bottom: 8px; font-size: 15px; font-weight: 700; letter-spacing: .02em; }
+.corpo ul { margin: 12px 0 0; padding-left: 20px; }
+.corpo li { margin-top: 6px; }
+.corpo li::marker { color: var(--taupe); }
+.corpo strong { font-weight: 700; }
+.corpo a { color: var(--marrom); text-underline-offset: 3px; }
+.corpo h2#referencias + ul li { font-size: 14px; line-height: 1.55; color: #6f6252; }
+
+.autora { margin-top: 52px; display: grid; grid-template-columns: 96px 1fr; gap: 22px; align-items: start; padding: 26px; background: rgba(248, 246, 234, .6); border: 1px solid rgba(153, 140, 120, .3); border-radius: 18px; }
+.autora img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: 50% 25%; }
+.autora .nome { font-family: var(--serifa); font-size: 24px; letter-spacing: -.02em; margin-bottom: 6px; }
+.autora p { font-size: 15px; line-height: 1.55; }
+.autora .botao { margin-top: 16px; max-width: 320px; }
+@media (max-width: 560px) { .autora { grid-template-columns: 1fr; } }
+.voltar { margin-top: 28px; font-size: 14px; }
+.voltar a { color: var(--marrom); }
+
+.aviso-rascunho { margin-bottom: 24px; padding: 12px 16px; border: 1px dashed var(--taupe); border-radius: 12px; font-size: 14px; color: var(--oliva); background: rgba(248, 246, 234, .7); }
+
+.lista-artigos { list-style: none; padding: 0; margin-top: 34px; }
+.lista-artigos li { border-top: 1px solid rgba(153, 140, 120, .3); }
+.lista-artigos a { display: block; padding: 24px 0; text-decoration: none; color: var(--marrom); }
+.lista-artigos .titulo { display: block; font-family: var(--serifa); font-size: 28px; line-height: 1.1; letter-spacing: -.03em; }
+.lista-artigos a:hover .titulo { text-decoration: underline; text-underline-offset: 4px; }
+.lista-artigos .resumo { display: block; margin-top: 8px; font-size: 15.5px; line-height: 1.55; }
+.lista-artigos .meta { display: block; margin-top: 8px; font-size: 12.5px; color: var(--taupe); }
+.vazio { margin-top: 34px; font-size: 16px; color: #7a6c5c; }
+
+.rodape-site { position: relative; z-index: 1; padding: 28px 20px 40px; text-align: center; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; color: var(--taupe); line-height: 2; border-top: 1px solid rgba(153, 140, 120, .25); }
+.rodape-site a { color: var(--taupe); }
+.rodape-site .aviso-legal { text-transform: none; letter-spacing: 0; font-size: 12px; max-width: 520px; margin: 10px auto 0; line-height: 1.5; }

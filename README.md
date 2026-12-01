@@ -6,6 +6,8 @@ Site estático, sem build: HTML e CSS puros, publicados como estão.
 |---|---|---|
 | `/` | home: abertura, o que opera (crianças × adultos), radiofrequência, formação, consultório, quem vem de outra cidade, agendar | no ar desde 08/11/2026 |
 | `/hub/` | página de links da bio do Instagram (agendar pelo WhatsApp, onde atendo, Instagram) | no ar quando publicar |
+| `/artigos/` | artigos (respiração, sono, amígdala, adenoide, coblation), gerados por `ferramentas/artigos.py` a partir de `artigos-fonte/`; passo a passo em `ferramentas/LEIA-ME.md` | estrutura no ar desde 01/12/2026; 1º artigo em rascunho |
+| `sitemap.xml`, `llms.txt`, `robots.txt` | mapa para o Google, resumo para assistentes de IA e permissão aos robôs (os de IA nomeados) | gerados pelo script (os dois primeiros) |
 | `/404.html` | página não encontrada, leva ao hub | pronta |
 | `assets/css/base.css` | paleta, fontes, título, botões e rodapé, comuns a todas as páginas | base |
 | `assets/img/` | monograma e foto | base |
